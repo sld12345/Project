@@ -1,0 +1,12 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make full height */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
